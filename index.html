@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#241322">
+  <title>A Little World For You ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="hearts" id="hearts" aria-hidden="true"></div>
+
+  <header>
+    <h2>♡ A Little World For You ♡</h2>
+  </header>
+
+  <main>
+    <section class="welcome" id="welcome">
+      <p class="small-title">A little surprise for someone special</p>
+      <h1>Hello, <span class="pink">May</span> ♡</h1>
+      <p class="description">I made something special just for you. Are you ready to open it?</p>
+      <button id="openButton">Open your surprise ♡</button>
+    </section>
+
+    <section class="letter-section hidden" id="letter">
+      <div class="envelope">💌</div>
+      <p class="small-title">A few words from me</p>
+      <h2>A Letter For You</h2>
+      <div class="letter-card">
+        <p>My dearest love,</p>
+        <p>
+          I wanted to create something different for you. Something that you can
+          open whenever you want and remember how special you are.
+        </p>
+        <p>
+          Every little moment matters, and I hope this small surprise brings a
+          smile to your day. There are still so many memories waiting to be made.
+        </p>
+        <p class="signature">With love, always ♡</p>
+      </div>
+      <button id="galleryButton">Discover our memories →</button>
+    </section>
+
+    <section class="gallery-section hidden" id="gallery">
+      <p class="small-title">Little moments, big meaning</p>
+      <h2>Our Little Memories ♡</h2>
+      <p class="description">We don't have so many pictures, but every picture tells a little story.</p>
+
+      <div class="gallery">
+        <figure class="photo">
+          <img src="assets/photos/photo1.jpg" alt="Our first memory" loading="lazy">
+          <figcaption>A pic of you I still have ♡</figcaption>
+        </figure>
+        <figure class="photo">
+          <img src="assets/photos/photo2.jpg" alt="A picture of me" loading="lazy">
+          <figcaption>A pic of me you can have</figcaption>
+        </figure>
+        <figure class="photo">
+          <img src="assets/photos/photo3.jpg" alt="A favorite picture" loading="lazy">
+          <figcaption>Maybe your next wallpaper?? ♡</figcaption>
+        </figure>
+      </div>
+
+      <button id="secretButton">I have one more thing for you →</button>
+    </section>
+
+    <section class="secret-section hidden" id="secret">
+      <div class="lock">🔐</div>
+      <p class="small-title">Just between us</p>
+      <h2>A Little Secret</h2>
+      <p class="description">Some surprises need a little key. Enter our special PIN to continue.</p>
+      <form id="pinForm" class="pin-card">
+        <label for="pinInput">Your secret PIN</label>
+        <input id="pinInput" type="password" inputmode="numeric" maxlength="8"
+               placeholder="Enter 8 digits" autocomplete="off" required>
+        <button type="submit">Unlock my surprise ♡</button>
+        <p id="pinMessage" class="pin-message" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section class="final-section hidden" id="final">
+      <div class="big-heart">❤️</div>
+      <p class="small-title">One last thing</p>
+      <h2>You are special to me.</h2>
+      <p class="description">
+        This little website is just a small way to show you how much you mean to me.
+        I hope it reminds you that you're appreciated, today and always.
+      </p>
+
+      <div class="countdown-card">
+        <p class="small-title">A date I'm looking forward to</p>
+        <h3>22 January 2028 ♡</h3>
+        <div class="countdown" aria-live="off">
+          <div><strong id="days">--</strong><span>Days</span></div>
+          <div><strong id="hours">--</strong><span>Hours</span></div>
+          <div><strong id="minutes">--</strong><span>Minutes</span></div>
+          <div><strong id="seconds">--</strong><span>Seconds</span></div>
+        </div>
+        <p id="countdownNote" class="countdown-note">Counting down to a special day.</p>
+      </div>
+
+      <h1 class="pink final-message">I hope you loved it ♡</h1>
+      <p>Made especially for you.</p>
+    </section>
+  </main>
+
+  <div class="music-player" aria-label="Music player">
+    <div class="music-info">
+      <span class="music-icon">♫</span>
+      <div>
+        <strong>Our song</strong>
+        <small>A little soundtrack for you</small>
+      </div>
+    </div>
+    <button id="musicButton" class="music-button" type="button" aria-label="Play music">▶</button>
+    <audio id="backgroundMusic" loop preload="metadata">
+      <source src="assets/music/our-song.mp3" type="audio/mpeg">
+      Your browser does not support audio.
+    </audio>
+  </div>
+
+  <footer>Made with love and passion ♡</footer>
+  <script src="script.js"></script>
+</body>
+</html>
